@@ -16,6 +16,7 @@ members = [
     "crates/db",
     "crates/gql",
     "crates/mcp",
+    "crates/supervisor-api",
     "crates/studio",
     "crates/subgraph",
     "crates/types",

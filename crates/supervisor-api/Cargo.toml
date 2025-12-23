@@ -1,0 +1,30 @@
+[package]
+name = "surfpool-supervisor-api"
+description = "REST HTTPS API for managing persistent Surfnet instances"
+version = { workspace = true }
+readme = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+
+[[bin]]
+name = "surfpool-supervisor-api"
+path = "src/main.rs"
+
+[dependencies]
+actix-web = { workspace = true, features = ["rustls-0_23", "macros"] }
+chrono = { workspace = true }
+env_logger = "0.11"
+futures = { workspace = true }
+reqwest = { workspace = true, features = ["json", "rustls-tls"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+surfpool-types = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros"] }
+tracing = { workspace = true }
+
+# TLS
+rustls = "0.23"
+rustls-pemfile = "2.2.0"
+
+
